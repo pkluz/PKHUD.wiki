@@ -18,3 +18,8 @@ class CustomFrameHUD : PKHUDProgressView{
     }
 }
 ```
+## HUD is covered by keyboard?
+
+```swift
+HUD.show(.progress, onView: UIApplication.shared.windows.last)
+```
